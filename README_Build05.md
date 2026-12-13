@@ -1,0 +1,6 @@
+# Build 05 — Advanced Calculation
+Apply only on Build 04; back up Project_D and stop Streamlit first. Copy app.py, advanced_leave.py, advanced_leave_ui.py and tests/test_advanced_leave.py into their existing relative paths. No DB or configuration file is included. Run `python -m pytest -q` and `streamlit run app.py`.
+
+Actual test result: 19 passed in 1.72s; Python syntax compilation passed. Tested on uploaded Build 02 + supplied Build 03 and Build 04 patches, not the current MacBook database. Browser UAT not performed.
+
+Manual-input prototype only. KR01 compares verified cumulative entitlements and selects the greater; KR02 uses anniversary entitlement. All accounted days must cover the same period, including advances and previously settled days where applicable. Does not automatically calculate termination-date entitlement, expiration, carryover, historical payouts, or recoverable amounts. No wage deduction. Advance limit 10 days from existing policy; outstanding-limit interpretation provisional. Attendance uses verified mutually exclusive counts and 80% threshold; below threshold uses manually verified eligible months. Excluded periods return review required, no automatic adjustment. Legal leave classification, statutory exceptions, posting, audit workflow and full BD/CR/specification validation outstanding. No production use.
